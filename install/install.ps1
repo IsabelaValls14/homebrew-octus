@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 
-$Repo = "ElmerAdrianV/homebrew-octus"
+$Repo = "IsabelaValls14/homebrew-octus"
 $InstallDir = "$env:LOCALAPPDATA\Octus\bin"
 $BinaryName = "octus.exe"
 $AssetName = "octus-windows.exe"

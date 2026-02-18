@@ -2,7 +2,7 @@
 set -e
 
 # Configuración
-REPO="ElmerAdrianV/homebrew-octus"
+REPO="IsabelaValls14/homebrew-octus"
 INSTALL_DIR="$HOME/.octus/bin"
 BINARY_NAME="octus"
 
