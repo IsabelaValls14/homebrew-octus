@@ -1,16 +1,16 @@
 class Octus < Formula
   desc "Octus - Onboarding Buddy CLI"
   homepage "https://github.com/IsabelaValls14/octus-cli"
-  version "0.1.3"
+  version "0.2.0"
 
   on_macos do
-    url "https://github.com/IsabelaValls14/homebrew-octus/releases/download/v0.1.3/octus-macos"
-    sha256 "69918c71814258b75f92d96a930c8e6bf67d323ae128aa354abf8753e2b2f2b7"
+    url "https://github.com/IsabelaValls14/homebrew-octus/releases/download/v0.2.0/octus-macos"
+    sha256 "1a0dd8352a756427e80962b3a6ebd4a7b163e2b1221d9417c76dd2fe4018fec8"
   end
 
   on_linux do
-    url "https://github.com/IsabelaValls14/homebrew-octus/releases/download/v0.1.3/octus-linux"
-    sha256 "b01b81c1ab5f72b9c1dfa5a870581271820492d8d069d9259378a388b754deba"
+    url "https://github.com/IsabelaValls14/homebrew-octus/releases/download/v0.2.0/octus-linux"
+    sha256 "3835d6aed78bf38535a6f2275da51009ee712a6687ff97f9aea12d79c34b775d"
   end
 
   def install
